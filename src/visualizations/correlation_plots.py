@@ -3,7 +3,8 @@ import matplotlib.pyplot as plt
 import numpy as np
 
 def correlation_heatmap(df):
-    corr = df.corr(numeric_only=True)
+    df_plot = df.drop(columns=["Parch", "SibSp", "Survival_Label"], errors='ignore')
+    corr = df_plot.corr(numeric_only=True)
     mask = np.triu(np.ones_like(corr, dtype=bool))
     sns.heatmap(corr, annot=True, cmap='coolwarm', mask=mask, linewidths=0.5)
     plt.title("Correlation Heatmap")

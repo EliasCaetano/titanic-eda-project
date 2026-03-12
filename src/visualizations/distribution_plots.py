@@ -32,16 +32,17 @@ def fare_distribution(df):
     plt.show()
 
 def age_distribution_by_survival_boxplot(df):
-    sns.boxplot(x="Survived", y="Age", data=df, hue="Survived", palette=['red', 'green'])
-    sns.stripplot(x="Survived", y="Age", data=df, color="black", alpha=0.3)
+    df_plot = update_surv_values(df)
+    sns.boxplot(x="Survival_Label", y="Age", data=df_plot, hue="Survival_Label", palette=['red', 'green'])
+    sns.stripplot(x="Survival_Label", y="Age", data=df_plot, color="black", alpha=0.3)
     plt.title("Age Distribution by Survival")
     plt.xlabel("Survived")
     plt.ylabel("Age")
     plt.show()
 
 def fare_distribution_by_survival_boxplot(df):
-    sns.boxplot(x="Survived", y="Fare", data=df, hue='Survived', palette=['red', 'green'])
-    sns.stripplot(x="Survived", y="Fare", data=df, color="black", alpha=0.3)
+    df_plot = update_surv_values(df)
+    sns.boxplot(x="Survival_Label", y="Fare", data=df_plot, hue="Survival_Label", palette=['red', 'green'])
     plt.title("Fare Distribution by Survival")
     plt.xlabel("Survived")
     plt.ylabel("Fare")
