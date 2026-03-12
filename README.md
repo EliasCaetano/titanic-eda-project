@@ -14,7 +14,7 @@ The goal of the project is to demonstrate a complete beginner-level data science
 
 ## PROJECT STRUCTURE
 
-
+```
 titanic-eda-project
 │
 ├── data
@@ -44,7 +44,7 @@ titanic-eda-project
 ├── main.py
 ├── requirements.txt
 └── README.md
-
+```
 
 ## DATASET
 
